@@ -1,0 +1,40 @@
+{{#if myProducts.length}}
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+        {{#each myProducts}}
+            <div class="col">
+                <div class="card shadow-sm"> 
+                    <img src="{{image}}" alt="Image">
+                    <div class="card-body pb-0">
+                        <p class="card-text fw-bold fs-2">{{title}}</p>
+                        <p class="card-text">{{description}}</p>
+                        <div class="d-flex justify-content-between align-items-center"> 
+                            <div class="d-flex gap-2 align-items-center">
+                               <div class="d-flex align-items-center text-body-secondary">
+                                    <i class="fa-regular fa-user pe-2 pb-1"></i>
+                                    <p class="avatar pt-3 fs-5 text-uppercase"> {{getNameCharacter user.firstName user.lastName}} </p>
+                                </div>
+                                <p class="m-0">{{user.firstName}} {{user.lastName}}</p> 
+                            </div>
+                            <small class="text-body-secondary fs-5">{{price}}.00$</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        {{/each}}
+    </div>
+{{else}}
+<div class="row ">
+    <div class="col-sm-12">
+        <div class="col-sm-12 col-sm-offset-2 text-center">
+            <div class="">
+                <p class="h1 mb-0">404</p>
+            </div>
+            <div class="zero_gif"></div>
+            <div>
+                <h2>Add new products</h2>
+                <a href="/add" class="btn btn-primary btn-lg mb-5">Add products</a>
+            </div>  
+        </div>
+    </div>
+</div>
+{{/if}}

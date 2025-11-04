@@ -1,0 +1,25 @@
+body {
+  background-color: #fff;
+}
+
+.avatar {
+  letter-spacing: 2px;
+}
+
+.delete-btn {
+  border: none;
+  outline: none;
+  background-color: transparent;
+}
+
+.delete-btn:hover {
+  color: #fff;
+}
+
+.zero_gif {
+  width: 100%;
+  height: 300px;
+  background-image: url(https://cdn.dribbble.com/userupload/20420676/file/original-aac8f7f838812fa53cd92617fad5f892.gif);
+  background-repeat: no-repeat;
+  background-position: center;
+}
